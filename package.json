@@ -1,0 +1,7 @@
+{
+  "name": "galeria-imagenes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Galería de imágenes compartidas: Vercel + Supabase (capa gratuita)"
+}
